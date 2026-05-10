@@ -5,7 +5,9 @@
   "packageManager": "pnpm@10.33.0",
   "type": "module",
   "scripts": {
-    "test": "pnpm dlx codemod@latest jssg test -l tsx ./scripts/codemod.ts",
+    "test": "pnpm test:tsx && pnpm test:json",
+    "test:tsx": "pnpm dlx codemod@latest jssg test -l tsx ./scripts/codemod.ts tests/tsx",
+    "test:json": "pnpm dlx codemod@latest jssg test -l json ./scripts/codemod.ts tests/json",
     "check-types": "tsc --noEmit"
   },
   "devDependencies": {

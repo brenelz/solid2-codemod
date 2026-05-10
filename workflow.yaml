@@ -29,14 +29,26 @@ nodes:
             - "**/node_modules/**"
             - "**/dist/**"
             - "**/build/**"
-
-
-  - id: install-package-skill
-    name: Install Package Skill
-    type: automatic
-    steps:
-      - id: install-package-skill
-        name: Install package skill
-        install-skill:
-          package: "solid2"
-          path: "./agents/skill/solid2/SKILL.md"
+      - name: "Update package manifests"
+        js-ast-grep:
+          js_file: scripts/codemod.ts
+          base_path: "."
+          language: "json"
+          include:
+            - "**/package.json"
+          exclude:
+            - "**/node_modules/**"
+            - "**/dist/**"
+            - "**/build/**"
+      - name: "Update TypeScript JSX config"
+        js-ast-grep:
+          js_file: scripts/codemod.ts
+          base_path: "."
+          language: "json"
+          include:
+            - "**/tsconfig.json"
+            - "**/tsconfig.*.json"
+          exclude:
+            - "**/node_modules/**"
+            - "**/dist/**"
+            - "**/build/**"

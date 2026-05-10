@@ -1,0 +1,10 @@
+{
+  "name": "solid-app",
+  "dependencies": {
+    "@solidjs/router": "^0.15.0",
+    "solid-js": "^1.9.0"
+  },
+  "devDependencies": {
+    "vite-plugin-solid": "^2.11.0"
+  }
+}

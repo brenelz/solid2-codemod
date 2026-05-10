@@ -5,6 +5,15 @@ import { createStore, unwrap } from "solid-js/store";
 import h from "solid-js/h";
 import html from "solid-js/html";
 import { createRenderer } from "solid-js/universal";
+import {
+  Dialog,
+  DialogContent,
+} from "~/components/ui/dialog";
+
+const oldExample = `import { ErrorBoundary, Suspense } from "solid-js";
+<ErrorBoundary>
+  <Suspense />
+</ErrorBoundary>`;
 
 const plain = unwrap(store);
 const merged = mergeProps(defaults, props);
