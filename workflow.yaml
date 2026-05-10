@@ -7,13 +7,24 @@ nodes:
     name: Apply AST Transformations
     type: automatic
     steps:
-      - name: "Scan matching typescript files and apply fixes"
+      - name: "Scan matching TypeScript files and apply fixes"
         js-ast-grep:
           js_file: scripts/codemod.ts
           base_path: "."
           language: "typescript"
           include:
-            - "**/*.{ts,tsx,mts,cts}"
+            - "**/*.{ts,mts,cts}"
+          exclude:
+            - "**/node_modules/**"
+            - "**/dist/**"
+            - "**/build/**"
+      - name: "Scan matching JSX files and apply fixes"
+        js-ast-grep:
+          js_file: scripts/codemod.ts
+          base_path: "."
+          language: "tsx"
+          include:
+            - "**/*.{jsx,tsx}"
           exclude:
             - "**/node_modules/**"
             - "**/dist/**"

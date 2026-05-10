@@ -1,6 +1,6 @@
 ---
 name: "solid2"
-description: "Transform legacy code patterns"
+description: "Upgrade from Solid 1.0 to Solid 2.0"
 allowed-tools:
   - Bash(codemod *)
 ---

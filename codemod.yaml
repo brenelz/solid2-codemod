@@ -2,14 +2,13 @@ schema_version: "1.0"
 
 name: "solid2"
 version: "0.1.0"
-description: "Transform legacy code patterns"
-author: "Author <author@example.com>"
+description: "Upgrade from Solid 1.0 to Solid 2.0"
+author: "Brenley <brenleydueck@gmail.com>"
 license: "MIT"
-
 
 targets:
   # Keep this aligned with the files matched in workflow.yaml.
-  languages: ["typescript"]
+  languages: ["javascript", "typescript"]
 
 keywords: ["transformation", "migration"]
 

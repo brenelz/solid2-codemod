@@ -1,11 +1,11 @@
 {
   "name": "solid2",
   "version": "0.1.0",
-  "description": "Transform legacy code patterns",
+  "description": "Upgrade from Solid 1.0 to 2.0.",
   "packageManager": "pnpm@10.33.0",
   "type": "module",
   "scripts": {
-    "test": "pnpm dlx codemod@latest jssg test -l typescript ./scripts/codemod.ts",
+    "test": "pnpm dlx codemod@latest jssg test -l tsx ./scripts/codemod.ts",
     "check-types": "tsc --noEmit"
   },
   "devDependencies": {

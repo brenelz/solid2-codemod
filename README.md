@@ -1,6 +1,6 @@
 # solid2
 
-Transform legacy code patterns
+Upgrade from Solid 1.0 to 2.0.
 
 ## Installation
 
