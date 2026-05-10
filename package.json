@@ -1,0 +1,15 @@
+{
+  "name": "solid2",
+  "version": "0.1.0",
+  "description": "Transform legacy code patterns",
+  "packageManager": "pnpm@10.33.0",
+  "type": "module",
+  "scripts": {
+    "test": "pnpm dlx codemod@latest jssg test -l typescript ./scripts/codemod.ts",
+    "check-types": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@codemod.com/jssg-types": "latest",
+    "typescript": "latest"
+  }
+}
